@@ -1,0 +1,391 @@
+date,commodity,city,model,price
+2026-11-01,Beans(mash),Karachi,Linear Regression,464.7
+2026-12-01,Beans(mash),Karachi,Linear Regression,466.19
+2027-01-01,Beans(mash),Karachi,Linear Regression,466.16
+2027-02-01,Beans(mash),Karachi,Linear Regression,472.98
+2027-03-01,Beans(mash),Karachi,Linear Regression,476.95
+2027-04-01,Beans(mash),Karachi,Linear Regression,479.27
+2026-11-01,Beans(mash),Lahore,Linear Regression,485.42
+2026-12-01,Beans(mash),Lahore,Linear Regression,488.64
+2027-01-01,Beans(mash),Lahore,Linear Regression,490.21
+2027-02-01,Beans(mash),Lahore,Linear Regression,494.73
+2027-03-01,Beans(mash),Lahore,Linear Regression,499.1
+2027-04-01,Beans(mash),Lahore,Linear Regression,503.6
+2026-11-01,Beans(mash),Multan,Linear Regression,501.03
+2026-12-01,Beans(mash),Multan,Linear Regression,503.94
+2027-01-01,Beans(mash),Multan,Linear Regression,504.38
+2027-02-01,Beans(mash),Multan,Linear Regression,505.57
+2027-03-01,Beans(mash),Multan,Linear Regression,509.25
+2027-04-01,Beans(mash),Multan,Linear Regression,513.57
+2026-11-01,Beans(mash),Peshawar,Linear Regression,472.06
+2026-12-01,Beans(mash),Peshawar,Linear Regression,474.89
+2027-01-01,Beans(mash),Peshawar,Linear Regression,476.62
+2027-02-01,Beans(mash),Peshawar,Linear Regression,481.02
+2027-03-01,Beans(mash),Peshawar,Linear Regression,483.62
+2027-04-01,Beans(mash),Peshawar,Linear Regression,486.63
+2026-11-01,Beans(mash),Quetta,Linear Regression,501.55
+2026-12-01,Beans(mash),Quetta,Linear Regression,501.52
+2027-01-01,Beans(mash),Quetta,Linear Regression,501.27
+2027-02-01,Beans(mash),Quetta,Linear Regression,502.9
+2027-03-01,Beans(mash),Quetta,Linear Regression,506.23
+2027-04-01,Beans(mash),Quetta,Linear Regression,510.16
+2026-11-01,Eggs,Karachi,SARIMA,278.21
+2026-12-01,Eggs,Karachi,SARIMA,278.92
+2027-01-01,Eggs,Karachi,SARIMA,274.12
+2027-02-01,Eggs,Karachi,SARIMA,249.63
+2027-03-01,Eggs,Karachi,SARIMA,229.22
+2027-04-01,Eggs,Karachi,SARIMA,239.58
+2026-11-01,Eggs,Lahore,SARIMA,267.96
+2026-12-01,Eggs,Lahore,SARIMA,273.88
+2027-01-01,Eggs,Lahore,SARIMA,266.83
+2027-02-01,Eggs,Lahore,SARIMA,243.12
+2027-03-01,Eggs,Lahore,SARIMA,222.34
+2027-04-01,Eggs,Lahore,SARIMA,236.04
+2026-11-01,Eggs,Multan,SARIMA,260.68
+2026-12-01,Eggs,Multan,SARIMA,263.78
+2027-01-01,Eggs,Multan,SARIMA,261.77
+2027-02-01,Eggs,Multan,SARIMA,236.22
+2027-03-01,Eggs,Multan,SARIMA,223.54
+2027-04-01,Eggs,Multan,SARIMA,232.67
+2026-11-01,Eggs,Peshawar,SARIMA,281.51
+2026-12-01,Eggs,Peshawar,SARIMA,282.07
+2027-01-01,Eggs,Peshawar,SARIMA,281.72
+2027-02-01,Eggs,Peshawar,SARIMA,265.21
+2027-03-01,Eggs,Peshawar,SARIMA,249.39
+2027-04-01,Eggs,Peshawar,SARIMA,253.93
+2026-11-01,Eggs,Quetta,SARIMA,263.58
+2026-12-01,Eggs,Quetta,SARIMA,262.71
+2027-01-01,Eggs,Quetta,SARIMA,261.36
+2027-02-01,Eggs,Quetta,SARIMA,250.28
+2027-03-01,Eggs,Quetta,SARIMA,237.28
+2027-04-01,Eggs,Quetta,SARIMA,233.25
+2026-11-01,Ghee (artificial),Karachi,SARIMA,633.51
+2026-12-01,Ghee (artificial),Karachi,SARIMA,634.29
+2027-01-01,Ghee (artificial),Karachi,SARIMA,635.24
+2027-02-01,Ghee (artificial),Karachi,SARIMA,635.61
+2027-03-01,Ghee (artificial),Karachi,SARIMA,635.8
+2027-04-01,Ghee (artificial),Karachi,SARIMA,635.97
+2026-11-01,Ghee (artificial),Lahore,SARIMA,632.43
+2026-12-01,Ghee (artificial),Lahore,SARIMA,634.98
+2027-01-01,Ghee (artificial),Lahore,SARIMA,635.79
+2027-02-01,Ghee (artificial),Lahore,SARIMA,633.74
+2027-03-01,Ghee (artificial),Lahore,SARIMA,633.01
+2027-04-01,Ghee (artificial),Lahore,SARIMA,633.33
+2026-11-01,Ghee (artificial),Multan,SARIMA,632.58
+2026-12-01,Ghee (artificial),Multan,SARIMA,637.72
+2027-01-01,Ghee (artificial),Multan,SARIMA,639.36
+2027-02-01,Ghee (artificial),Multan,SARIMA,638.98
+2027-03-01,Ghee (artificial),Multan,SARIMA,638.79
+2027-04-01,Ghee (artificial),Multan,SARIMA,635.33
+2026-11-01,Ghee (artificial),Peshawar,SARIMA,631.54
+2026-12-01,Ghee (artificial),Peshawar,SARIMA,631.45
+2027-01-01,Ghee (artificial),Peshawar,SARIMA,633.09
+2027-02-01,Ghee (artificial),Peshawar,SARIMA,635.51
+2027-03-01,Ghee (artificial),Peshawar,SARIMA,632.44
+2027-04-01,Ghee (artificial),Peshawar,SARIMA,632.44
+2026-11-01,Ghee (artificial),Quetta,SARIMA,634.64
+2026-12-01,Ghee (artificial),Quetta,SARIMA,637.19
+2027-01-01,Ghee (artificial),Quetta,SARIMA,641.6
+2027-02-01,Ghee (artificial),Quetta,SARIMA,635.88
+2027-03-01,Ghee (artificial),Quetta,SARIMA,635.88
+2027-04-01,Ghee (artificial),Quetta,SARIMA,635.88
+2026-11-01,Lentils (masur),Karachi,SARIMA,276.02
+2026-12-01,Lentils (masur),Karachi,SARIMA,275.5
+2027-01-01,Lentils (masur),Karachi,SARIMA,275.16
+2027-02-01,Lentils (masur),Karachi,SARIMA,274.79
+2027-03-01,Lentils (masur),Karachi,SARIMA,274.77
+2027-04-01,Lentils (masur),Karachi,SARIMA,274.82
+2026-11-01,Lentils (masur),Lahore,SARIMA,246.65
+2026-12-01,Lentils (masur),Lahore,SARIMA,247.12
+2027-01-01,Lentils (masur),Lahore,SARIMA,247.27
+2027-02-01,Lentils (masur),Lahore,SARIMA,247.43
+2027-03-01,Lentils (masur),Lahore,SARIMA,247.48
+2027-04-01,Lentils (masur),Lahore,SARIMA,247.53
+2026-11-01,Lentils (masur),Multan,SARIMA,295.79
+2026-12-01,Lentils (masur),Multan,SARIMA,295.81
+2027-01-01,Lentils (masur),Multan,SARIMA,295.07
+2027-02-01,Lentils (masur),Multan,SARIMA,294.52
+2027-03-01,Lentils (masur),Multan,SARIMA,294.52
+2027-04-01,Lentils (masur),Multan,SARIMA,295.27
+2026-11-01,Lentils (masur),Peshawar,SARIMA,267.42
+2026-12-01,Lentils (masur),Peshawar,SARIMA,267.83
+2027-01-01,Lentils (masur),Peshawar,SARIMA,267.92
+2027-02-01,Lentils (masur),Peshawar,SARIMA,272.57
+2027-03-01,Lentils (masur),Peshawar,SARIMA,273.68
+2027-04-01,Lentils (masur),Peshawar,SARIMA,274.24
+2026-11-01,Lentils (masur),Quetta,SARIMA,303.2
+2026-12-01,Lentils (masur),Quetta,SARIMA,303.82
+2027-01-01,Lentils (masur),Quetta,SARIMA,306.17
+2027-02-01,Lentils (masur),Quetta,SARIMA,307.01
+2027-03-01,Lentils (masur),Quetta,SARIMA,308.5
+2027-04-01,Lentils (masur),Quetta,SARIMA,307.07
+2026-11-01,Lentils (moong),Karachi,Naive (last price),353.0
+2026-12-01,Lentils (moong),Karachi,Naive (last price),353.0
+2027-01-01,Lentils (moong),Karachi,Naive (last price),353.0
+2027-02-01,Lentils (moong),Karachi,Naive (last price),353.0
+2027-03-01,Lentils (moong),Karachi,Naive (last price),353.0
+2027-04-01,Lentils (moong),Karachi,Naive (last price),353.0
+2026-11-01,Lentils (moong),Lahore,Naive (last price),329.0
+2026-12-01,Lentils (moong),Lahore,Naive (last price),329.0
+2027-01-01,Lentils (moong),Lahore,Naive (last price),329.0
+2027-02-01,Lentils (moong),Lahore,Naive (last price),329.0
+2027-03-01,Lentils (moong),Lahore,Naive (last price),329.0
+2027-04-01,Lentils (moong),Lahore,Naive (last price),329.0
+2026-11-01,Lentils (moong),Multan,Naive (last price),391.0
+2026-12-01,Lentils (moong),Multan,Naive (last price),391.0
+2027-01-01,Lentils (moong),Multan,Naive (last price),391.0
+2027-02-01,Lentils (moong),Multan,Naive (last price),391.0
+2027-03-01,Lentils (moong),Multan,Naive (last price),391.0
+2027-04-01,Lentils (moong),Multan,Naive (last price),391.0
+2026-11-01,Lentils (moong),Peshawar,Naive (last price),340.0
+2026-12-01,Lentils (moong),Peshawar,Naive (last price),340.0
+2027-01-01,Lentils (moong),Peshawar,Naive (last price),340.0
+2027-02-01,Lentils (moong),Peshawar,Naive (last price),340.0
+2027-03-01,Lentils (moong),Peshawar,Naive (last price),340.0
+2027-04-01,Lentils (moong),Peshawar,Naive (last price),340.0
+2026-11-01,Lentils (moong),Quetta,Naive (last price),426.0
+2026-12-01,Lentils (moong),Quetta,Naive (last price),426.0
+2027-01-01,Lentils (moong),Quetta,Naive (last price),426.0
+2027-02-01,Lentils (moong),Quetta,Naive (last price),426.0
+2027-03-01,Lentils (moong),Quetta,Naive (last price),426.0
+2027-04-01,Lentils (moong),Quetta,Naive (last price),426.0
+2026-11-01,Milk,Karachi,Naive (last price),240.0
+2026-12-01,Milk,Karachi,Naive (last price),240.0
+2027-01-01,Milk,Karachi,Naive (last price),240.0
+2027-02-01,Milk,Karachi,Naive (last price),240.0
+2027-03-01,Milk,Karachi,Naive (last price),240.0
+2027-04-01,Milk,Karachi,Naive (last price),240.0
+2026-11-01,Milk,Lahore,Naive (last price),213.0
+2026-12-01,Milk,Lahore,Naive (last price),213.0
+2027-01-01,Milk,Lahore,Naive (last price),213.0
+2027-02-01,Milk,Lahore,Naive (last price),213.0
+2027-03-01,Milk,Lahore,Naive (last price),213.0
+2027-04-01,Milk,Lahore,Naive (last price),213.0
+2026-11-01,Milk,Multan,Naive (last price),210.0
+2026-12-01,Milk,Multan,Naive (last price),210.0
+2027-01-01,Milk,Multan,Naive (last price),210.0
+2027-02-01,Milk,Multan,Naive (last price),210.0
+2027-03-01,Milk,Multan,Naive (last price),210.0
+2027-04-01,Milk,Multan,Naive (last price),210.0
+2026-11-01,Milk,Peshawar,Naive (last price),266.0
+2026-12-01,Milk,Peshawar,Naive (last price),266.0
+2027-01-01,Milk,Peshawar,Naive (last price),266.0
+2027-02-01,Milk,Peshawar,Naive (last price),266.0
+2027-03-01,Milk,Peshawar,Naive (last price),266.0
+2027-04-01,Milk,Peshawar,Naive (last price),266.0
+2026-11-01,Milk,Quetta,Naive (last price),220.0
+2026-12-01,Milk,Quetta,Naive (last price),220.0
+2027-01-01,Milk,Quetta,Naive (last price),220.0
+2027-02-01,Milk,Quetta,Naive (last price),220.0
+2027-03-01,Milk,Quetta,Naive (last price),220.0
+2027-04-01,Milk,Quetta,Naive (last price),220.0
+2026-11-01,Oil (cooking),Karachi,Random Forest,623.67
+2026-12-01,Oil (cooking),Karachi,Random Forest,629.22
+2027-01-01,Oil (cooking),Karachi,Random Forest,636.19
+2027-02-01,Oil (cooking),Karachi,Random Forest,640.5
+2027-03-01,Oil (cooking),Karachi,Random Forest,643.79
+2027-04-01,Oil (cooking),Karachi,Random Forest,650.49
+2026-11-01,Oil (cooking),Lahore,Random Forest,621.6
+2026-12-01,Oil (cooking),Lahore,Random Forest,629.21
+2027-01-01,Oil (cooking),Lahore,Random Forest,635.36
+2027-02-01,Oil (cooking),Lahore,Random Forest,636.28
+2027-03-01,Oil (cooking),Lahore,Random Forest,633.85
+2027-04-01,Oil (cooking),Lahore,Random Forest,632.49
+2026-11-01,Oil (cooking),Multan,Random Forest,622.69
+2026-12-01,Oil (cooking),Multan,Random Forest,630.15
+2027-01-01,Oil (cooking),Multan,Random Forest,635.65
+2027-02-01,Oil (cooking),Multan,Random Forest,636.35
+2027-03-01,Oil (cooking),Multan,Random Forest,637.07
+2027-04-01,Oil (cooking),Multan,Random Forest,636.13
+2026-11-01,Oil (cooking),Peshawar,Random Forest,623.46
+2026-12-01,Oil (cooking),Peshawar,Random Forest,631.49
+2027-01-01,Oil (cooking),Peshawar,Random Forest,635.71
+2027-02-01,Oil (cooking),Peshawar,Random Forest,638.38
+2027-03-01,Oil (cooking),Peshawar,Random Forest,639.87
+2027-04-01,Oil (cooking),Peshawar,Random Forest,644.64
+2026-11-01,Oil (cooking),Quetta,Random Forest,625.21
+2026-12-01,Oil (cooking),Quetta,Random Forest,635.08
+2027-01-01,Oil (cooking),Quetta,Random Forest,638.73
+2027-02-01,Oil (cooking),Quetta,Random Forest,636.31
+2027-03-01,Oil (cooking),Quetta,Random Forest,638.3
+2027-04-01,Oil (cooking),Quetta,Random Forest,645.05
+2026-11-01,Poultry,Karachi,XGBoost,447.15
+2026-12-01,Poultry,Karachi,XGBoost,427.02
+2027-01-01,Poultry,Karachi,XGBoost,421.39
+2027-02-01,Poultry,Karachi,XGBoost,406.19
+2027-03-01,Poultry,Karachi,XGBoost,406.19
+2027-04-01,Poultry,Karachi,XGBoost,407.26
+2026-11-01,Poultry,Lahore,XGBoost,371.02
+2026-12-01,Poultry,Lahore,XGBoost,374.19
+2027-01-01,Poultry,Lahore,XGBoost,380.65
+2027-02-01,Poultry,Lahore,XGBoost,382.53
+2027-03-01,Poultry,Lahore,XGBoost,384.54
+2027-04-01,Poultry,Lahore,XGBoost,386.72
+2026-11-01,Poultry,Multan,XGBoost,401.36
+2026-12-01,Poultry,Multan,XGBoost,399.61
+2027-01-01,Poultry,Multan,XGBoost,400.59
+2027-02-01,Poultry,Multan,XGBoost,392.22
+2027-03-01,Poultry,Multan,XGBoost,392.94
+2027-04-01,Poultry,Multan,XGBoost,394.72
+2026-11-01,Poultry,Peshawar,XGBoost,415.03
+2026-12-01,Poultry,Peshawar,XGBoost,418.57
+2027-01-01,Poultry,Peshawar,XGBoost,426.98
+2027-02-01,Poultry,Peshawar,XGBoost,429.66
+2027-03-01,Poultry,Peshawar,XGBoost,434.48
+2027-04-01,Poultry,Peshawar,XGBoost,439.84
+2026-11-01,Poultry,Quetta,XGBoost,447.67
+2026-12-01,Poultry,Quetta,XGBoost,445.56
+2027-01-01,Poultry,Quetta,XGBoost,448.83
+2027-02-01,Poultry,Quetta,XGBoost,450.34
+2027-03-01,Poultry,Quetta,XGBoost,452.88
+2027-04-01,Poultry,Quetta,XGBoost,455.45
+2026-11-01,"Rice (basmati, broken)",Karachi,Naive (last price),284.0
+2026-12-01,"Rice (basmati, broken)",Karachi,Naive (last price),284.0
+2027-01-01,"Rice (basmati, broken)",Karachi,Naive (last price),284.0
+2027-02-01,"Rice (basmati, broken)",Karachi,Naive (last price),284.0
+2027-03-01,"Rice (basmati, broken)",Karachi,Naive (last price),284.0
+2027-04-01,"Rice (basmati, broken)",Karachi,Naive (last price),284.0
+2026-11-01,"Rice (basmati, broken)",Lahore,Naive (last price),228.0
+2026-12-01,"Rice (basmati, broken)",Lahore,Naive (last price),228.0
+2027-01-01,"Rice (basmati, broken)",Lahore,Naive (last price),228.0
+2027-02-01,"Rice (basmati, broken)",Lahore,Naive (last price),228.0
+2027-03-01,"Rice (basmati, broken)",Lahore,Naive (last price),228.0
+2027-04-01,"Rice (basmati, broken)",Lahore,Naive (last price),228.0
+2026-11-01,"Rice (basmati, broken)",Multan,Naive (last price),193.0
+2026-12-01,"Rice (basmati, broken)",Multan,Naive (last price),193.0
+2027-01-01,"Rice (basmati, broken)",Multan,Naive (last price),193.0
+2027-02-01,"Rice (basmati, broken)",Multan,Naive (last price),193.0
+2027-03-01,"Rice (basmati, broken)",Multan,Naive (last price),193.0
+2027-04-01,"Rice (basmati, broken)",Multan,Naive (last price),193.0
+2026-11-01,"Rice (basmati, broken)",Peshawar,Naive (last price),222.0
+2026-12-01,"Rice (basmati, broken)",Peshawar,Naive (last price),222.0
+2027-01-01,"Rice (basmati, broken)",Peshawar,Naive (last price),222.0
+2027-02-01,"Rice (basmati, broken)",Peshawar,Naive (last price),222.0
+2027-03-01,"Rice (basmati, broken)",Peshawar,Naive (last price),222.0
+2027-04-01,"Rice (basmati, broken)",Peshawar,Naive (last price),222.0
+2026-11-01,"Rice (basmati, broken)",Quetta,Naive (last price),282.0
+2026-12-01,"Rice (basmati, broken)",Quetta,Naive (last price),282.0
+2027-01-01,"Rice (basmati, broken)",Quetta,Naive (last price),282.0
+2027-02-01,"Rice (basmati, broken)",Quetta,Naive (last price),282.0
+2027-03-01,"Rice (basmati, broken)",Quetta,Naive (last price),282.0
+2027-04-01,"Rice (basmati, broken)",Quetta,Naive (last price),282.0
+2026-11-01,Rice (coarse),Karachi,Naive (last price),175.0
+2026-12-01,Rice (coarse),Karachi,Naive (last price),175.0
+2027-01-01,Rice (coarse),Karachi,Naive (last price),175.0
+2027-02-01,Rice (coarse),Karachi,Naive (last price),175.0
+2027-03-01,Rice (coarse),Karachi,Naive (last price),175.0
+2027-04-01,Rice (coarse),Karachi,Naive (last price),175.0
+2026-11-01,Rice (coarse),Lahore,Naive (last price),154.0
+2026-12-01,Rice (coarse),Lahore,Naive (last price),154.0
+2027-01-01,Rice (coarse),Lahore,Naive (last price),154.0
+2027-02-01,Rice (coarse),Lahore,Naive (last price),154.0
+2027-03-01,Rice (coarse),Lahore,Naive (last price),154.0
+2027-04-01,Rice (coarse),Lahore,Naive (last price),154.0
+2026-11-01,Rice (coarse),Multan,Naive (last price),141.0
+2026-12-01,Rice (coarse),Multan,Naive (last price),141.0
+2027-01-01,Rice (coarse),Multan,Naive (last price),141.0
+2027-02-01,Rice (coarse),Multan,Naive (last price),141.0
+2027-03-01,Rice (coarse),Multan,Naive (last price),141.0
+2027-04-01,Rice (coarse),Multan,Naive (last price),141.0
+2026-11-01,Rice (coarse),Peshawar,Naive (last price),133.0
+2026-12-01,Rice (coarse),Peshawar,Naive (last price),133.0
+2027-01-01,Rice (coarse),Peshawar,Naive (last price),133.0
+2027-02-01,Rice (coarse),Peshawar,Naive (last price),133.0
+2027-03-01,Rice (coarse),Peshawar,Naive (last price),133.0
+2027-04-01,Rice (coarse),Peshawar,Naive (last price),133.0
+2026-11-01,Rice (coarse),Quetta,Naive (last price),168.0
+2026-12-01,Rice (coarse),Quetta,Naive (last price),168.0
+2027-01-01,Rice (coarse),Quetta,Naive (last price),168.0
+2027-02-01,Rice (coarse),Quetta,Naive (last price),168.0
+2027-03-01,Rice (coarse),Quetta,Naive (last price),168.0
+2027-04-01,Rice (coarse),Quetta,Naive (last price),168.0
+2026-11-01,Sugar,Karachi,Naive (last price),144.0
+2026-12-01,Sugar,Karachi,Naive (last price),144.0
+2027-01-01,Sugar,Karachi,Naive (last price),144.0
+2027-02-01,Sugar,Karachi,Naive (last price),144.0
+2027-03-01,Sugar,Karachi,Naive (last price),144.0
+2027-04-01,Sugar,Karachi,Naive (last price),144.0
+2026-11-01,Sugar,Lahore,Naive (last price),147.0
+2026-12-01,Sugar,Lahore,Naive (last price),147.0
+2027-01-01,Sugar,Lahore,Naive (last price),147.0
+2027-02-01,Sugar,Lahore,Naive (last price),147.0
+2027-03-01,Sugar,Lahore,Naive (last price),147.0
+2027-04-01,Sugar,Lahore,Naive (last price),147.0
+2026-11-01,Sugar,Multan,Naive (last price),140.0
+2026-12-01,Sugar,Multan,Naive (last price),140.0
+2027-01-01,Sugar,Multan,Naive (last price),140.0
+2027-02-01,Sugar,Multan,Naive (last price),140.0
+2027-03-01,Sugar,Multan,Naive (last price),140.0
+2027-04-01,Sugar,Multan,Naive (last price),140.0
+2026-11-01,Sugar,Peshawar,Naive (last price),145.0
+2026-12-01,Sugar,Peshawar,Naive (last price),145.0
+2027-01-01,Sugar,Peshawar,Naive (last price),145.0
+2027-02-01,Sugar,Peshawar,Naive (last price),145.0
+2027-03-01,Sugar,Peshawar,Naive (last price),145.0
+2027-04-01,Sugar,Peshawar,Naive (last price),145.0
+2026-11-01,Sugar,Quetta,Naive (last price),141.0
+2026-12-01,Sugar,Quetta,Naive (last price),141.0
+2027-01-01,Sugar,Quetta,Naive (last price),141.0
+2027-02-01,Sugar,Quetta,Naive (last price),141.0
+2027-03-01,Sugar,Quetta,Naive (last price),141.0
+2027-04-01,Sugar,Quetta,Naive (last price),141.0
+2026-11-01,Wheat,Karachi,Naive (last price),136.0
+2026-12-01,Wheat,Karachi,Naive (last price),136.0
+2027-01-01,Wheat,Karachi,Naive (last price),136.0
+2027-02-01,Wheat,Karachi,Naive (last price),136.0
+2027-03-01,Wheat,Karachi,Naive (last price),136.0
+2027-04-01,Wheat,Karachi,Naive (last price),136.0
+2026-11-01,Wheat,Lahore,Naive (last price),130.0
+2026-12-01,Wheat,Lahore,Naive (last price),130.0
+2027-01-01,Wheat,Lahore,Naive (last price),130.0
+2027-02-01,Wheat,Lahore,Naive (last price),130.0
+2027-03-01,Wheat,Lahore,Naive (last price),130.0
+2027-04-01,Wheat,Lahore,Naive (last price),130.0
+2026-11-01,Wheat,Multan,Naive (last price),127.0
+2026-12-01,Wheat,Multan,Naive (last price),127.0
+2027-01-01,Wheat,Multan,Naive (last price),127.0
+2027-02-01,Wheat,Multan,Naive (last price),127.0
+2027-03-01,Wheat,Multan,Naive (last price),127.0
+2027-04-01,Wheat,Multan,Naive (last price),127.0
+2026-11-01,Wheat,Peshawar,Naive (last price),142.0
+2026-12-01,Wheat,Peshawar,Naive (last price),142.0
+2027-01-01,Wheat,Peshawar,Naive (last price),142.0
+2027-02-01,Wheat,Peshawar,Naive (last price),142.0
+2027-03-01,Wheat,Peshawar,Naive (last price),142.0
+2027-04-01,Wheat,Peshawar,Naive (last price),142.0
+2026-11-01,Wheat,Quetta,Naive (last price),136.0
+2026-12-01,Wheat,Quetta,Naive (last price),136.0
+2027-01-01,Wheat,Quetta,Naive (last price),136.0
+2027-02-01,Wheat,Quetta,Naive (last price),136.0
+2027-03-01,Wheat,Quetta,Naive (last price),136.0
+2027-04-01,Wheat,Quetta,Naive (last price),136.0
+2026-11-01,Wheat flour,Karachi,Naive (last price),165.0
+2026-12-01,Wheat flour,Karachi,Naive (last price),165.0
+2027-01-01,Wheat flour,Karachi,Naive (last price),165.0
+2027-02-01,Wheat flour,Karachi,Naive (last price),165.0
+2027-03-01,Wheat flour,Karachi,Naive (last price),165.0
+2027-04-01,Wheat flour,Karachi,Naive (last price),165.0
+2026-11-01,Wheat flour,Lahore,Naive (last price),116.0
+2026-12-01,Wheat flour,Lahore,Naive (last price),116.0
+2027-01-01,Wheat flour,Lahore,Naive (last price),116.0
+2027-02-01,Wheat flour,Lahore,Naive (last price),116.0
+2027-03-01,Wheat flour,Lahore,Naive (last price),116.0
+2027-04-01,Wheat flour,Lahore,Naive (last price),116.0
+2026-11-01,Wheat flour,Multan,Naive (last price),120.0
+2026-12-01,Wheat flour,Multan,Naive (last price),120.0
+2027-01-01,Wheat flour,Multan,Naive (last price),120.0
+2027-02-01,Wheat flour,Multan,Naive (last price),120.0
+2027-03-01,Wheat flour,Multan,Naive (last price),120.0
+2027-04-01,Wheat flour,Multan,Naive (last price),120.0
+2026-11-01,Wheat flour,Peshawar,Naive (last price),152.0
+2026-12-01,Wheat flour,Peshawar,Naive (last price),152.0
+2027-01-01,Wheat flour,Peshawar,Naive (last price),152.0
+2027-02-01,Wheat flour,Peshawar,Naive (last price),152.0
+2027-03-01,Wheat flour,Peshawar,Naive (last price),152.0
+2027-04-01,Wheat flour,Peshawar,Naive (last price),152.0
+2026-11-01,Wheat flour,Quetta,Naive (last price),155.0
+2026-12-01,Wheat flour,Quetta,Naive (last price),155.0
+2027-01-01,Wheat flour,Quetta,Naive (last price),155.0
+2027-02-01,Wheat flour,Quetta,Naive (last price),155.0
+2027-03-01,Wheat flour,Quetta,Naive (last price),155.0
+2027-04-01,Wheat flour,Quetta,Naive (last price),155.0
